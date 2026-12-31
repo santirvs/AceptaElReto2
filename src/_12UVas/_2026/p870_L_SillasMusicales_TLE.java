@@ -2,7 +2,6 @@ package _12UVas._2026;
 
 import java.io.IOException;
 import java.io.InputStream;
-import java.util.Scanner;
 
 /**
  * @author santi
@@ -23,7 +22,7 @@ import java.util.Scanner;
  * - Al final queda exactamente un jugador sin silla; se devuelve su sector original (1-based).
  */
 
-public class p870_L_SillasMusicales {
+public class p870_L_SillasMusicales_TLE {
 
     static class FR_Int {
         private InputStream in = System.in;
